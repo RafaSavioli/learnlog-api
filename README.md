@@ -8,3 +8,4 @@
 
 Build an API with FastAPI
 
+Author: Rafael Savioli
